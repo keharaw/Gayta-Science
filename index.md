@@ -9,7 +9,7 @@ With the growth of social media, hate speech has taken on new forms which has al
 
 ### *Motivations*
 
-The 2022 Fifa World Cup hosted in Qatar presented a critical event in which LGBTQ+ rights became the forefront of debates. Qatar is the first Arab nation to host the tournament, and marked a return to normality since the COVID-19 pandemic. However, this decision is not one without controversy. From migrant workers to accusations of a corrupt bidding process, the media has reported on many issues in Qatar. One major debate has been that of the LGBTQ+ community. Homosexual relationships are illegal under Qatar’s Islamic law.[^5] Thus, players and fans were unable to freely express their identity or support. This led to widespread debates on social media regarding different cultures, values and beliefs.
+The 2022 Fifa World Cup hosted in Qatar presented a critical event in which LGBTQ+ rights became the forefront of debates. Qatar is the first Arab nation to host the tournament, and marked a return to normality since the COVID-19 pandemic. However, this decision is not one without controversy. From migrant workers, forced labour and modern day slavery to accusations of a corrupt bidding process, the media has reported on many issues in Qatar. One major debate has been that of the LGBTQ+ community. Homosexual relationships are illegal under Qatar’s Islamic law.[^5] Thus, players and fans were unable to freely express their identity or support. This led to widespread debates on social media regarding different cultures, values and beliefs.
 
 ### *Aims*
 
