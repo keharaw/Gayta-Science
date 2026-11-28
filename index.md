@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-*By Kehara Warnakulasuriya, Idil Balci and Jessy Yang*
+*By Kehara Warnakulasuriya and Jessy Yang*
 
 ## Introduction
 
